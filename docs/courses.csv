@@ -1,7 +1,7 @@
 ﻿ingredient;unite;quantite_necessaire;stock_quantite;quantite_manquante;quantite_conditionnement;nombre_conditionnements;quantite_a_acheter;cout_estime;cout_reel
 Bœuf haché;g;250.0;0.0;250.0;500.0;1;500.0;;
-Carotte;g;850.0;0.0;850.0;100.0;9;900.0;1.35;1.79
-Paprika;g;9.0;0.0;9.0;40.0;1;40.0;1.0;0.56
-Pomme;g;750.0;300.0;450.0;150.0;3;450.0;0.96;1.8
-Riz;g;280.0;90.0;190.0;500.0;1;500.0;1.1;2.11
-Skyr;g;1250.0;0.0;1250.0;450.0;3;1350.0;6.75;5.67
+Carotte;g;400.0;0.0;400.0;100.0;4;400.0;0.6;0.8
+Moutarde;g;15.0;0.0;15.0;370.0;1;370.0;1.27;
+Pomme;g;450.0;150.0;300.0;150.0;2;300.0;0.64;1.2
+Riz;g;120.0;90.0;30.0;500.0;1;500.0;1.1;2.11
+Skyr;g;750.0;0.0;750.0;450.0;2;900.0;4.5;3.78
