@@ -248,5 +248,30 @@
       }
     },
     "genere_le": "2026-12-07T18:10:16.701017+00:00"
+  },
+  {
+    "semaine": "2026-12-14",
+    "diners": [
+      12,
+      26,
+      5,
+      3,
+      20,
+      27,
+      10
+    ],
+    "lundi_midi": 10,
+    "periode": "lundi_suivant",
+    "regles": {
+      "menu": {
+        "nombre_non_vegetariens": 2,
+        "recettes_distinctes": true,
+        "dejeuner_identique_au_diner_precedent": true
+      },
+      "selection": {
+        "recettes_actives_uniquement": true
+      }
+    },
+    "genere_le": "2026-12-14T18:26:07.754660+00:00"
   }
 ]
